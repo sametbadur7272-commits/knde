@@ -1,0 +1,6 @@
+h3_id: H3 Res 10 hücre kimliği (birim: metin, kaynak: knde_aday_yaylacik_vrb_69_v1.gpkg, yön: nötr)
+ndvi_yaz_medyan: Yaz NDVI hücre medyanı (birim: boyutsuz [-1, 1], kaynak: Sentinel-2 L2A 2025-08-31 Planetary Computer v8, yön: yüksek = daha fazla yeşil örtü)
+ndvi_kis_medyan: Kış NDVI hücre medyanı (birim: boyutsuz [-1, 1], kaynak: Sentinel-2 L2A 2025-02-10 Planetary Computer v8, yön: yüksek = daha fazla kalıcı yeşil örtü)
+park_oran: Hücre içi kırpılmış park alanı oranı (birim: oran [0, 1], kaynak: OSM knde_osm_v5_erisim.gpkg parklar, yön: yüksek = daha fazla park alanı)
+genis_yesil_oran: Hücre içi kırpılmış geniş yeşil alan oranı (birim: oran [0, 1], kaynak: OSM turkey-latest.osm.pbf park/garden/forest/grass/wood/grassland, yön: yüksek = daha fazla yeşil alan)
+lst_yaz_ort_K: Yaz yüzey sıcaklığı hücre ortalaması (birim: Kelvin, kaynak: Landsat 9 C2 L2 lwir11 2025-08-31 Planetary Computer, yön: yüksek = daha yüksek yüzey sıcaklığı)

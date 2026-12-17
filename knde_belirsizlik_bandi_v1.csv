@@ -1,0 +1,70 @@
+h3_id,mahalle,puan_ref,sira_ref,sira_min,sira_medyan,sira_maks,bant_genisligi
+8a3f66a4c78ffff,Yaylacık,0.6629,1,1,1.0,1,0
+8a3f66a4c42ffff,Yaylacık,0.6447,2,2,2.0,3,1
+8a3f66a4c527fff,Yaylacık,0.6279,3,3,3.0,5,2
+8a3f66a4ccd7fff,Yaylacık,0.6272,4,3,4.0,8,5
+8a3f66a4c507fff,Yaylacık,0.6179,5,5,5.0,13,8
+8a3f66a4c517fff,Yaylacık,0.6127,6,5,6.0,10,5
+8a3f66a4c55ffff,Yaylacık,0.6105,7,2,6.0,11,9
+8a3f66a4c477fff,Yaylacık,0.5991,8,3,8.0,13,10
+8a3f66a4c79ffff,Yaylacık,0.5929,9,5,9.0,17,12
+8a3f66a4e85ffff,Vali Rahmi Bey,0.5859,10,9,10.5,15,6
+8a3f66a4c797fff,Yaylacık,0.5844,11,6,10.5,22,16
+8a3f66a4c50ffff,Yaylacık,0.5806,12,4,12.0,25,21
+8a3f66a4e867fff,Vali Rahmi Bey,0.5702,13,9,14.0,30,21
+8a3f66a4c7affff,Yaylacık,0.5697,14,9,14.0,20,11
+8a3f66a4c467fff,Yaylacık,0.5663,15,12,15.0,21,9
+8a3f66a4c51ffff,Yaylacık,0.5663,15,13,15.5,21,8
+8a3f66a4c737fff,Yaylacık,0.5641,17,10,16.0,19,9
+8a3f66a4e91ffff,Vali Rahmi Bey,0.5612,18,9,18.0,31,22
+8a3f66a4c447fff,Yaylacık,0.5543,19,9,19.0,43,34
+8a3f66a4c407fff,Yaylacık,0.5531,20,16,20.0,27,11
+8a3f66a4e82ffff,Vali Rahmi Bey,0.5451,21,12,22.0,33,21
+8a3f66a4c097fff,Yaylacık,0.5442,22,15,22.0,25,10
+8a3f66a4c45ffff,Yaylacık,0.5404,23,13,24.0,40,27
+8a3f66a4c40ffff,Yaylacık,0.5397,24,16,24.0,31,15
+8a3f66a4c4effff,Yaylacık,0.5382,25,16,25.0,29,13
+8a3f66a4c4e7fff,Yaylacık,0.533,26,23,27.0,32,9
+8a3f66a4c46ffff,Yaylacık,0.5328,27,18,27.0,35,17
+8a3f66a4c44ffff,Yaylacık,0.5327,28,17,28.0,31,14
+8a3f66a4c577fff,Yaylacık,0.5317,29,19,28.5,37,18
+8a3f66a4c497fff,Vali Rahmi Bey,0.5259,30,18,31.0,39,21
+8a3f66a4c457fff,Yaylacık,0.5257,31,15,31.0,52,37
+8a3f66a4e847fff,Vali Rahmi Bey,0.5174,32,24,32.5,41,17
+8a3f66a4c52ffff,Yaylacık,0.517,33,27,33.0,44,17
+8a3f66a4e917fff,Vali Rahmi Bey,0.5062,34,20,34.0,44,24
+8a3f66a4c557fff,Yaylacık,0.5018,35,29,35.0,56,27
+8a3f66a4c7a7fff,Yaylacık,0.4991,36,23,36.0,45,22
+8a3f66a4ccdffff,Yaylacık,0.4976,37,32,37.5,54,22
+8a3f66a4c7b7fff,Yaylacık,0.4964,38,19,38.0,47,28
+8a3f66a4c49ffff,Vali Rahmi Bey,0.4946,39,36,39.0,47,11
+8a3f66a4e80ffff,Vali Rahmi Bey,0.4904,40,23,40.5,49,26
+8a3f66a4e857fff,Vali Rahmi Bey,0.4873,41,37,41.5,53,16
+8a3f66a4c427fff,Yaylacık,0.4857,42,34,43.5,57,23
+8a3f66a4e9affff,Vali Rahmi Bey,0.4855,43,29,42.5,47,18
+8a3f66a4e807fff,Vali Rahmi Bey,0.4848,44,28,43.5,48,20
+8a3f66a4c787fff,Yaylacık,0.4839,45,24,45.0,55,31
+8a3f66a4eba7fff,Vali Rahmi Bey,0.4822,46,32,46.0,52,20
+8a3f66a4e837fff,Vali Rahmi Bey,0.4799,47,33,46.5,51,18
+8a3f66a4c717fff,Yaylacık,0.4766,48,32,48.0,50,18
+8a3f66a4e877fff,Vali Rahmi Bey,0.4761,49,41,48.5,55,14
+8a3f66a4e95ffff,Vali Rahmi Bey,0.4649,50,34,50.0,54,20
+8a3f66a4e9a7fff,Vali Rahmi Bey,0.4614,51,30,51.0,59,29
+8a3f66a4e84ffff,Vali Rahmi Bey,0.4516,52,48,53.0,56,8
+8a3f66a4e907fff,Vali Rahmi Bey,0.4496,53,46,54.0,58,12
+8a3f66a4e94ffff,Vali Rahmi Bey,0.4496,53,38,53.5,61,23
+8a3f66a4c547fff,Yaylacık,0.447,55,50,54.5,67,17
+8a3f66a4c4d7fff,Diger/Disi,0.4422,56,44,57.0,62,18
+8a3f66a4eb37fff,Vali Rahmi Bey,0.4413,57,42,57.0,67,25
+8a3f66a4e8effff,Vali Rahmi Bey,0.4376,58,53,58.0,63,10
+8a3f66a4c437fff,Yaylacık,0.4268,59,52,59.5,64,12
+8a3f66a4eb27fff,Vali Rahmi Bey,0.4243,60,58,61.5,66,8
+8a3f66a4c4cffff,Yaylacık,0.4226,61,49,61.0,64,15
+8a3f66a4c567fff,Yaylacık,0.4194,62,53,62.0,65,12
+8a3f66a4e86ffff,Vali Rahmi Bey,0.4188,63,60,63.0,64,4
+8a3f66a4c4c7fff,Yaylacık,0.4187,64,57,63.0,65,8
+8a3f66a4eb17fff,Vali Rahmi Bey,0.4109,65,50,65.0,66,16
+8a3f66a4e827fff,Vali Rahmi Bey,0.3995,66,61,66.0,66,5
+8a3f66a4ebb7fff,Vali Rahmi Bey,0.3742,67,65,67.0,67,2
+8a3f66a4e90ffff,Vali Rahmi Bey,0.3219,68,68,68.0,69,1
+8a3f66a4e957fff,Vali Rahmi Bey,0.3138,69,68,69.0,69,1

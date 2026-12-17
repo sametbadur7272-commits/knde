@@ -1,0 +1,18 @@
+kod,aciklama,dosya,spearman_rho,ortusme_n,ortusme_yuzde,sinir_esitlik,h1_durum
+sel40_erisim60,"Sel/Erisim 0,40/0,60",knde_01_veri/knde_duyarlilik_sel40_erisim60_v1.csv,0.9498,10,71.4,1,GECTI
+sel60_erisim40,"Sel/Erisim 0,60/0,40",knde_01_veri/knde_duyarlilik_sel60_erisim40_v1.csv,0.8848,12,85.7,1,KALDI
+maruziyet_eksi20,Maruziyet agirligi -%20 (0.5556/0.4444),knde_01_veri/knde_duyarlilik_maruziyet_eksi20_v1.csv,0.9909,14,100.0,1,GECTI
+maruziyet_arti20,Maruziyet agirligi +%20 (0.4545/0.5455),knde_01_veri/knde_duyarlilik_maruziyet_arti20_v1.csv,0.9924,12,85.7,1,GECTI
+erisim_park_eksi20,Erisim Park -%20,knde_01_veri/knde_duyarlilik_erisim_park_eksi20_v1.csv,0.9961,13,92.9,1,GECTI
+erisim_park_arti20,Erisim Park +%20,knde_01_veri/knde_duyarlilik_erisim_park_arti20_v1.csv,0.9971,13,92.9,1,GECTI
+erisim_okul_eksi20,Erisim Okul -%20,knde_01_veri/knde_duyarlilik_erisim_okul_eksi20_v1.csv,0.9966,14,100.0,1,GECTI
+erisim_okul_arti20,Erisim Okul +%20,knde_01_veri/knde_duyarlilik_erisim_okul_arti20_v1.csv,0.9949,12,85.7,1,GECTI
+erisim_hk30_eksi20,Erisim Hastane/Klinik (30dk) -%20,knde_01_veri/knde_duyarlilik_erisim_hk30_eksi20_v1.csv,0.9977,13,92.9,1,GECTI
+erisim_hk30_arti20,Erisim Hastane/Klinik (30dk) +%20,knde_01_veri/knde_duyarlilik_erisim_hk30_arti20_v1.csv,0.9971,13,92.9,1,GECTI
+erisim_eczane_eksi20,Erisim Eczane -%20,knde_01_veri/knde_duyarlilik_erisim_eczane_eksi20_v1.csv,0.9966,12,85.7,1,GECTI
+erisim_eczane_arti20,Erisim Eczane +%20,knde_01_veri/knde_duyarlilik_erisim_eczane_arti20_v1.csv,0.9965,14,100.0,1,GECTI
+erisim_ulasim_eksi20,Erisim Ulasim -%20,knde_01_veri/knde_duyarlilik_erisim_ulasim_eksi20_v1.csv,0.9973,14,100.0,1,GECTI
+erisim_ulasim_arti20,Erisim Ulasim +%20,knde_01_veri/knde_duyarlilik_erisim_ulasim_arti20_v1.csv,0.9983,13,92.9,1,GECTI
+maruziyet_hk_okul_haric,Maruziyet hastane/okul sayisi cikarilmis,knde_01_veri/knde_duyarlilik_maruziyet_hk_okul_haric_v1.csv,0.9386,11,78.6,1,GECTI
+hand_esik50,HAND v2 esik 50,knde_01_veri/knde_duyarlilik_hand_esik50_v1.csv,0.9711,13,92.9,1,GECTI
+hand_esik200,HAND v2 esik 200,knde_01_veri/knde_duyarlilik_hand_esik200_v1.csv,0.9923,14,100.0,1,GECTI

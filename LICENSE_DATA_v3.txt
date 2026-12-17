@@ -1,0 +1,9 @@
+Bu paketteki hücre düzeyi veri tabloları ve mekânsal katmanlar OpenStreetMap türevidir ve ODbL 1.0 ile lisanslanmıştır:
+- knde_osm_v5_erisim.gpkg
+- knde_yaya_agi_v1.gpkg
+- knde_aday_yaylacik_vrb_69_v1.gpkg
+
+ODbL 1.0 (Open Data Commons Open Database License)
+Atıf: © OpenStreetMap contributors
+Telif / Haklar: https://www.openstreetmap.org/copyright
+Lisans metni: https://opendatacommons.org/licenses/odbl/1-0/

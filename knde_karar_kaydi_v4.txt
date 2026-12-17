@@ -1,0 +1,11 @@
+[KARAR - GEÇERLİ NDVI KAYNAĞI]
+- Geçerli NDVI kaynağı: knde_01_veri/knde_s2_ndvi_dogru_v8.csv
+
+[GEÇERSİZ DOSYALAR — sağ şerit kayması, kullanılmaz]
+- knde_01_veri/knde_s2_ndvi_ofsetsiz_scl_v6.csv — sağ şerit kayması, kullanılmaz
+- knde_01_veri/uydu_s2/s2_ndvi_yaz.tif — sağ şerit kayması, kullanılmaz
+- knde_01_veri/uydu_s2/s2_ndvi_kis.tif — sağ şerit kayması, kullanılmaz
+
+[KARAR - LST ESAS YÖNTEMİ]
+- LST esas yöntemi: Planetary Computer landsat-c2-l2 lwir11 üzerinden doğrudan rasterio.mask.mask(..., crop=True, nodata=0, all_touched=False) ile hücre ortalaması (knde_01_veri/knde_yesil_isi_uret_v1.py).
+- Eski ara raster yöntemi (knde_01_veri/uydu_s2/lst_673_tmp.tif): kullanılmaz.

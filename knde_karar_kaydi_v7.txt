@@ -1,0 +1,3 @@
+Yeşil alan, kullanıcı kararıyla genel puana eşit ağırlıkla eklendi (1/3).
+Test 1 (±%20 / ±%10 ağırlık duyarlılığı, 17 sürüm): 17/17 geçti.
+Test 2 (uç ağırlık sürümleri 0,60/0,20/0,20 dahil 17 sürüm): 15/17 geçti.
